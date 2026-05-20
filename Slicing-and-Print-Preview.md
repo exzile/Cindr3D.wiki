@@ -107,6 +107,8 @@ When labels are present, Cindr3D can expose object cancellation in the printer U
 
 Calibration utilities help generate and inspect print-tuning models.
 
+For a workflow-oriented calibration checklist, see [[Calibration Workflows]].
+
 Common calibration areas:
 
 - First layer

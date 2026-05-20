@@ -8,6 +8,8 @@ Cindr3D combines CAD, print preparation, printer operations, and local AI toolin
 
 The Design workspace focuses on browser-based CAD and printable model creation.
 
+Deep dives: [[Sketching and Dimensions]], [[CAD Features and Timeline]], [[Drawing and Export Workflows]], and [[Mesh Repair and Imports]].
+
 Highlights include:
 
 - 3D viewport with orbit, pan, zoom, and view-cube navigation
@@ -24,6 +26,8 @@ Highlights include:
 ## Prepare Workspace
 
 The Prepare workspace handles plate setup, slicing, and print-preview inspection.
+
+Deep dives: [[Prepare Object Walkthrough]], [[Prepare Profiles and Printer Creation]], [[Slicer Settings Reference]], [[Calibration Workflows]], and [[G-code Preview Simulation and Breakpoints]].
 
 ![Cindr3D Prepare workflow overview](images/cindr3d-workflow-prepare.png)
 

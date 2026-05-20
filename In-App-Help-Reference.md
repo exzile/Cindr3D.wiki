@@ -12,8 +12,12 @@ Cindr3D includes a built-in Help guide from the question-mark button in the top 
 | Guided tutorials | Browser-local tutorial progress for first design, calibration, pressure advance, and object cancellation tasks | [[Guided Tutorials]] |
 | Design workspace | Sketch-to-feature flow, parametric library, configurations, drawings, mesh repair, components, timeline, inspection, and viewport navigation | [[CAD and Modeling]] |
 | Sketching and dimensions | Sketch planes, draw tools, constraints, dimensions, palette controls, and finishing sketches | [[Sketching and Dimensions]] |
+| CAD features and timeline | Create and modify features, construction geometry, component tree, and editable feature history | [[CAD Features and Timeline]] |
+| Drawing and export workflows | Drawing views, SVG/DXF/PDF output, imports, model exports, and settings bundles | [[Drawing and Export Workflows]] |
+| Mesh repair and imports | Mesh diagnostics, duplicate vertices, normals, non-manifold geometry, and repair-before-slicing flow | [[Mesh Repair and Imports]] |
 | Prepare and slicing | Plate setup, printer/material profiles, slicer settings, slicing, preview, simulation, G-code export, and section view | [[Slicing and Print Preview]] |
 | Slicer setting help | Layer height, walls, infill, speed, retraction, supports, adhesion, expansion, adaptive layers, and seams | [[Slicer Settings Reference]] |
+| Calibration workflows | First layer, temperature, flow, retraction, pressure advance, input shaper, dimensional accuracy, and volumetric speed | [[Calibration Workflows]] |
 | 3D Printer workspace | Fleet cards, monitor dashboard, card layout editing, dashboard preview, connection setup, per-printer settings, and printer tools | [[Printer Workflows]] |
 | Integrations and enclosure safety | Webhooks, MQTT, Home Assistant, chamber controls, air quality, door sensors, stepper tuning, and profile import | [[Integrations and Automation]] |
 | Print farm intelligence | Smart queues, all-camera grid, A/B comparison, spool inventory, and layer gallery | [[Print Farm Intelligence]] |

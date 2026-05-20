@@ -17,8 +17,12 @@
 
 - [[CAD and Modeling]]
 - [[Sketching and Dimensions]]
+- [[CAD Features and Timeline]]
+- [[Drawing and Export Workflows]]
+- [[Mesh Repair and Imports]]
 - [[Slicing and Print Preview]]
 - [[Slicer Settings Reference]]
+- [[Calibration Workflows]]
 - [[Integrations and Automation]]
 - [[Release and Roadmap]]
 - [[Troubleshooting]]

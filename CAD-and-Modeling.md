@@ -42,6 +42,8 @@ Best practice:
 
 Solid features turn sketches and bodies into printable geometry.
 
+For the feature/timeline reference, see [[CAD Features and Timeline]].
+
 Available feature families include:
 
 - Extrude
@@ -93,6 +95,8 @@ Keep configuration names descriptive so exported files and future edits stay und
 
 The drawing workspace can generate orthographic views from the model.
 
+For exports and drawing handoff, see [[Drawing and Export Workflows]].
+
 Supported output targets include:
 
 - SVG
@@ -104,6 +108,8 @@ Use drawings when you need a shop-facing reference, a dimensioned review artifac
 ## Mesh Repair
 
 Mesh repair tools help prepare imported geometry for printing.
+
+For a deeper repair checklist, see [[Mesh Repair and Imports]].
 
 Common checks and fixes:
 
