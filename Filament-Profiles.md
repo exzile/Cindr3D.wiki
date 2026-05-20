@@ -2,6 +2,8 @@
 
 Filament profiles store the material settings used most often for a printer. They help keep temperature, cooling, retraction, and flow choices consistent across prints.
 
+![Cindr3D printer settings navigation](images/help-printer-settings-rail-crop.png)
+
 ## What a Profile Stores
 
 - Material type: PLA, PETG, ABS, TPU, PC, Nylon, ASA, or Other.
@@ -31,6 +33,8 @@ The starred profile is the default for dashboard filament-change workflows. Keep
 ## Relationship to Prepare
 
 Prepare uses both printer and material context. The printer profile defines machine limits and G-code flavor; the filament profile defines material behavior.
+
+![Cindr3D Prepare profile buttons](images/cindr3d-prepare-profiles-ribbon-crop.png)
 
 ## Related Pages
 

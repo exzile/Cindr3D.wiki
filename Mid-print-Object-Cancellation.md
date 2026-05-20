@@ -2,6 +2,8 @@
 
 Object cancellation lets you stop one failed object on a multi-part plate while the rest of the print continues. Cindr3D exposes the workflow through printer tools and dashboard cards, but the firmware performs the actual skip behavior.
 
+![Cindr3D G-code panel with object labels](images/cindr3d-gcode-panel-crop.png)
+
 ## Firmware Support
 
 - Klipper: sends `EXCLUDE_OBJECT NAME=<name>` through Moonraker. Requires `[exclude_object]` in `printer.cfg`.

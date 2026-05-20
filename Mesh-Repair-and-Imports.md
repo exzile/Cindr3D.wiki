@@ -2,6 +2,8 @@
 
 Imported meshes can carry duplicate vertices, stale normals, boundary edges, non-manifold geometry, and degenerate faces. Repair tools help make those models printable before they reach Prepare.
 
+![Cindr3D design workspace](images/cindr3d-design-workspace.png)
+
 ## When to Repair
 
 Run mesh checks when:

@@ -2,6 +2,8 @@
 
 This page collects common issues and first checks.
 
+![Cindr3D printer connection settings](images/help-printer-connection-settings.png)
+
 ## Local App Does Not Start
 
 Check Node version:

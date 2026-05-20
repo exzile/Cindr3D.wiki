@@ -2,6 +2,8 @@
 
 Cindr3D includes cross-firmware utilities for resonance compensation, pressure advance, power control, spool tracking, timelapse, and update awareness.
 
+![Cindr3D printer analytics](images/cindr3d-printer-analytics-crop.png)
+
 ## Input Shaper
 
 Input shaping reduces ringing caused by frame vibration during fast moves.

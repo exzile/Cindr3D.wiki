@@ -6,6 +6,21 @@ Use this wiki as the practical handbook for setting up, running, and extending t
 
 ![Cindr3D home overview](images/cindr3d-home-overview.png)
 
+## Choose Your Path
+
+| Goal | Start here | Then read |
+|------|------------|-----------|
+| Run the app locally | [[Getting Started]] | [[Development and Testing]], [[Self Hosting and Updates]] |
+| Learn the workflow | [[Operator Runbooks]] | [[Guided Tutorials]], [[Feature Overview]] |
+| Model a part | [[Sketching and Dimensions]] | [[CAD Features and Timeline]], [[Drawing and Export Workflows]] |
+| Repair/import geometry | [[Mesh Repair and Imports]] | [[CAD and Modeling]], [[Slicing and Print Preview]] |
+| Prepare a print | [[Prepare Object Walkthrough]] | [[Prepare Profiles and Printer Creation]], [[Slicer Settings Reference]] |
+| Inspect G-code | [[G-code Preview Simulation and Breakpoints]] | [[Slicing and Print Preview]], [[Mid-print Object Cancellation]] |
+| Add a printer | [[Printer Connection Setup]] | [[USB Connection (Web Serial)]], [[Camera Setup]] |
+| Operate a printer | [[Printer Workflows]] | [[Dashboard Layout Editing]], [[Printer Interface Gallery]] |
+| Run multiple printers | [[Print Farm Intelligence]] | [[Filament Profiles]], [[Camera Setup]] |
+| Tune print quality | [[Calibration Workflows]] | [[Print Tuning and Utilities]], [[Slicer Settings Reference]] |
+
 ## Start Here
 
 - [[Getting Started]] - install dependencies, run the app, and build production assets.

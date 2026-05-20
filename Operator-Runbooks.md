@@ -2,6 +2,8 @@
 
 This page collects practical checklists for common Cindr3D workflows. Use it when you want the short path through the wiki rather than the full reference.
 
+![Cindr3D Prepare workflow overview](images/cindr3d-workflow-prepare.png)
+
 ## First Local Run
 
 1. Clone the repository.
@@ -129,6 +131,8 @@ References:
 
 ## Shared Printer Dashboard
 
+![Cindr3D dashboard edit layout mode](images/cindr3d-dashboard-edit-layout.png)
+
 1. Open Monitor.
 2. Enter dashboard edit layout mode.
 3. Move live status, camera, temperature, files, macros, and preview cards into the first viewport.
@@ -144,6 +148,8 @@ References:
 - [[Print Farm Intelligence]]
 
 ## Multi-printer Queue
+
+![Cindr3D print workflow overview](images/cindr3d-workflow-print.png)
 
 1. Confirm each printer has connection settings, material profile, and camera if needed.
 2. Assign loaded spools/materials.

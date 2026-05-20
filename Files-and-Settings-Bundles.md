@@ -2,6 +2,8 @@
 
 Cindr3D stores design documents, workspace settings, printer profiles, and app preferences in different scopes. Understanding the difference makes backup and migration easier.
 
+![Cindr3D printer settings navigation](images/help-printer-settings-rail-crop.png)
+
 ## Design Documents
 
 Use **Open Design** and **Save Design** in the Design workspace to read and write CAD design files.

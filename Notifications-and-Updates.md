@@ -2,6 +2,8 @@
 
 The bell in the top bar aggregates printer alerts and site update status. It is the place to check when something changes in the background.
 
+![Cindr3D top bar quick actions](images/help-topbar-quick-actions-crop.png)
+
 ## Notifications
 
 Notifications can include:

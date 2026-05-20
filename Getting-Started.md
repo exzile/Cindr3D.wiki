@@ -2,6 +2,8 @@
 
 This page covers the common local setup path for Cindr3D.
 
+![Cindr3D home overview](images/cindr3d-home-overview.png)
+
 ## Requirements
 
 - Node.js 22.12.0 or newer

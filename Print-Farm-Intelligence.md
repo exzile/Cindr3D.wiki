@@ -2,6 +2,8 @@
 
 Cindr3D can coordinate work across multiple printers through queues, camera grids, comparison tools, spool tracking, and layer galleries. These tools are useful for small farms, shared workshops, and anyone running more than one machine.
 
+![Cindr3D print farm overview](images/cindr3d-print-farm-overview-crop.png)
+
 ## Smart Print Queue
 
 The Queue tab coordinates jobs across saved printers. The queue persists locally, so pending jobs can survive a browser restart and reconnect to live printer state when the app opens again.
@@ -22,6 +24,8 @@ The fleet dashboard includes a compact queue preview so operators can see upcomi
 ## All Cameras Grid
 
 Use All Cameras when the shop needs a wall view instead of opening each printer monitor individually.
+
+![Cindr3D printer feature grid](images/cindr3d-printer-feature-grid-crop.png)
 
 The grid can show:
 

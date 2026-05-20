@@ -2,6 +2,8 @@
 
 Cindr3D's Design workspace is built around editable features. Prefer feature-driven geometry when a part may need later edits, variants, or documentation.
 
+![Cindr3D design overview](images/help-design-overview.png)
+
 ## Modeling Flow
 
 A typical part follows this sequence:

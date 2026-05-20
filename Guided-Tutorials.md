@@ -2,6 +2,8 @@
 
 Cindr3D's in-app Help panel includes short guided tutorials with resumable progress. They are designed as first wins: small enough to finish in one sitting, but useful enough to teach the workflow.
 
+![Cindr3D design overview](images/help-design-overview.png)
+
 Progress is stored in the browser, so users can close Help and resume later on the same machine.
 
 ## Tutorial Format

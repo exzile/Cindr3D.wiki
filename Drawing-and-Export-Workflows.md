@@ -2,6 +2,8 @@
 
 The Drawing workspace creates shop-facing 2D output from visible Design geometry. Exports let a model move to printers, CAD tools, slicers, or documentation.
 
+![Cindr3D design workspace](images/cindr3d-design-workspace.png)
+
 ## Drawing Workspace
 
 Switch to Drawing after creating visible Design geometry.

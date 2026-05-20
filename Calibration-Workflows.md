@@ -2,6 +2,8 @@
 
 Calibration connects three things: printer hardware, filament behavior, and slicer settings. Run calibration per printer, material, nozzle, and profile combination.
 
+![Cindr3D Prepare settings panel](images/help-prepare-settings.png)
+
 ## First Layer
 
 First-layer calibration verifies bed level, Z offset, bed adhesion, and extrusion consistency.

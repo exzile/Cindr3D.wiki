@@ -2,6 +2,8 @@
 
 Safety limits are guard rails on temperature setpoints and emergency commands. They are not a substitute for firmware safety features, but they help prevent accidental app-side commands.
 
+![Cindr3D printer settings navigation](images/help-printer-settings-rail-crop.png)
+
 ## Temperature Caps
 
 Printer behavior settings can cap setpoints before commands leave Cindr3D.
