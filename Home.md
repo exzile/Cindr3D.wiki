@@ -26,6 +26,7 @@ Use this wiki as the practical handbook for setting up, running, and extending t
 - [[Visual Interface Tour]] - screenshot-led tour of the landing page and main workspaces.
 - [[Printer Interface Gallery]] - focused screenshots of the connected printer dashboard, status, macros, analytics, and bed height map.
 - [[Dashboard Layout Editing]] - screenshot walkthrough of editing dashboard cards, toggling hidden cards, and customizing the layout.
+- [[Prepare Object Walkthrough]] - object-loaded Prepare workflow with cropped screenshots, printability checks, slicing preview, and G-code inspection.
 
 ## Quick Facts
 

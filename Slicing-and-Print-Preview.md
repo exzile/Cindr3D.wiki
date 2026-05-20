@@ -4,6 +4,8 @@ The Prepare workspace handles plate setup, slicing, calibration, and G-code insp
 
 ![Cindr3D Prepare workspace](images/cindr3d-prepare-workspace.png)
 
+For an object-loaded screenshot walkthrough, see [[Prepare Object Walkthrough]].
+
 ## Plate Setup
 
 Use the plate view to arrange one or more objects before slicing.
@@ -44,6 +46,8 @@ The slicing pipeline is designed to support:
 
 The preview view helps inspect generated toolpaths before sending them to a printer.
 
+![Cindr3D sliced preview](images/cindr3d-prepare-preview-toolpath-crop.png)
+
 Useful preview controls:
 
 - Layer slider
@@ -62,6 +66,8 @@ Use the preview to catch obvious print risks: missing walls, unexpected travel, 
 ## Raw G-code Dock
 
 The G-code dock provides a raw listing for deeper inspection.
+
+![Cindr3D G-code panel](images/cindr3d-prepare-gcode-panel.png)
 
 Features include:
 

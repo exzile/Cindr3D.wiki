@@ -34,6 +34,14 @@ The Prepare workspace combines object-on-plate management, a build volume previe
 
 ![Cindr3D Prepare workspace](images/cindr3d-prepare-workspace.png)
 
+With an object loaded, the Prepare view exposes object selection, transform controls, printability checks, and slicer settings around the build plate.
+
+![Cindr3D object loaded in Prepare](images/cindr3d-prepare-object-loaded-full.png)
+
+After slicing, the Preview view shows generated toolpaths, layer controls, print summary, and export/send actions.
+
+![Cindr3D sliced preview](images/cindr3d-prepare-preview-full.png)
+
 ### Printer
 
 The printer dashboard starts with connection setup, then unlocks live controls, files, configuration, monitoring, and camera panels when a printer is configured.

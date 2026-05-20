@@ -19,6 +19,7 @@
 - [[Visual Interface Tour]]
 - [[Printer Interface Gallery]]
 - [[Dashboard Layout Editing]]
+- [[Prepare Object Walkthrough]]
 
 ## Project
 
