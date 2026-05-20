@@ -28,6 +28,8 @@ The Design workspace uses a CAD-style ribbon, model browser, large 3D viewport, 
 
 ![Cindr3D Design workspace](images/cindr3d-design-workspace.png)
 
+For a focused, cropped tour of an actual sketched and extruded box object, see [[Design Box Walkthrough]].
+
 ### Prepare
 
 The Prepare workspace combines object-on-plate management, a build volume preview, slicing actions, and detailed slicer settings.

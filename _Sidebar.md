@@ -13,6 +13,7 @@
 ## Design
 
 - [[CAD and Modeling]]
+- [[Design Box Walkthrough]]
 - [[Sketching and Dimensions]]
 - [[CAD Features and Timeline]]
 - [[Drawing and Export Workflows]]

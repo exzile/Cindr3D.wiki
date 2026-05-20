@@ -4,6 +4,8 @@ Cindr3D's Design workspace is built around editable features. Prefer feature-dri
 
 ![Cindr3D design overview](images/help-design-overview.png)
 
+For cropped screenshots of a sketch/extrude box feature history, see [[Design Box Walkthrough]].
+
 ## Modeling Flow
 
 A typical part follows this sequence:

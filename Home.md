@@ -39,6 +39,7 @@ Use this wiki as the practical handbook for setting up, running, and extending t
 ## Deep Dives
 
 - [[CAD and Modeling]] - sketching, features, configurations, drawings, mesh repair, and exports.
+- [[Design Box Walkthrough]] - cropped screenshot tour of a sketched and extruded box object in the Design workspace.
 - [[Sketching and Dimensions]] - sketch planes, draw tools, constraints, dimensions, and palette controls.
 - [[CAD Features and Timeline]] - create/modify features, construction geometry, components, and editable history.
 - [[Drawing and Export Workflows]] - generated drawing views, SVG/DXF/PDF output, model imports, and exports.
