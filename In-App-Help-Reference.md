@@ -9,12 +9,13 @@ Cindr3D includes a built-in Help guide from the question-mark button in the top 
 | In-app topic | What it covers | Related wiki page |
 |--------------|----------------|-------------------|
 | Getting started | Workspace selector, top bar, File menu, settings bundles, and theme controls | [[Getting Started]] |
-| Guided tutorials | Browser-local tutorial progress for first design, calibration, pressure advance, and object cancellation tasks | [[Feature Overview]] |
+| Guided tutorials | Browser-local tutorial progress for first design, calibration, pressure advance, and object cancellation tasks | [[Guided Tutorials]] |
 | Design workspace | Sketch-to-feature flow, parametric library, configurations, drawings, mesh repair, components, timeline, inspection, and viewport navigation | [[CAD and Modeling]] |
 | Sketching and dimensions | Sketch planes, draw tools, constraints, dimensions, palette controls, and finishing sketches | [[CAD and Modeling]] |
 | Prepare and slicing | Plate setup, printer/material profiles, slicer settings, slicing, preview, simulation, G-code export, and section view | [[Slicing and Print Preview]] |
 | 3D Printer workspace | Fleet cards, monitor dashboard, card layout editing, dashboard preview, connection setup, per-printer settings, and printer tools | [[Printer Workflows]] |
 | Integrations and enclosure safety | Webhooks, MQTT, Home Assistant, chamber controls, air quality, door sensors, stepper tuning, and profile import | [[Integrations and Automation]] |
+| Print farm intelligence | Smart queues, all-camera grid, A/B comparison, spool inventory, and layer gallery | [[Print Farm Intelligence]] |
 | Connection setup | Network and USB connection flows across Duet/RRF, Klipper, Marlin, Smoothie, grbl, Repetier, and generic G-code devices | [[Printer Connection Setup]] |
 | USB connection | Web Serial requirements, port selection, baud rate, diagnostics, and USB limitations | [[USB Connection (Web Serial)]] |
 | Cameras | Camera settings, stream testing, saved previews, dashboard cards, and common browser/RTSP caveats | [[Camera Setup]] |
@@ -24,6 +25,8 @@ Cindr3D includes a built-in Help guide from the question-mark button in the top 
 | Safety limits | Temperature caps, warning thresholds, thermal alerts, and emergency-stop confirmation | [[Safety Limits]] |
 | Files and settings bundles | Design files, workspace settings bundles, backups, and per-printer/global preferences | [[Files and Settings Bundles]] |
 | Notifications and updates | Bell alerts, severity preferences, site update checks, and install flow | [[Notifications and Updates]] |
+| Keyboard shortcuts | Design, Sketch, and universal keyboard bindings | [[Keyboard Shortcuts]] |
+| Tips and tricks | Modeling, slicing, printer operation, and print farm habits | [[Tips and Tricks]] |
 | AI assistant and MCP | Local MCP pairing, AI workspace tools, screenshots, model context, and troubleshooting | [[AI Assistant and MCP]] |
 | Troubleshooting | Startup, Vite, slicing, preview, printer connection, camera, update, and AI/MCP fixes | [[Troubleshooting]] |
 

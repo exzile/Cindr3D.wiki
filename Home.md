@@ -9,6 +9,7 @@ Use this wiki as the practical handbook for setting up, running, and extending t
 ## Start Here
 
 - [[Getting Started]] - install dependencies, run the app, and build production assets.
+- [[Guided Tutorials]] - first-win workflows for CAD, calibration, pressure advance, and object cancellation.
 - [[Feature Overview]] - understand the Design, Prepare, 3D Printer, and AI workspaces.
 - [[Printer Workflows]] - connect printers, monitor jobs, use cameras, and manage firmware-specific features.
 - [[Printer Connection Setup]] - firmware, network, USB, presets, testing, and reconnect setup.
@@ -29,12 +30,15 @@ Use this wiki as the practical handbook for setting up, running, and extending t
 - [[In-App Help Reference]] - wiki mirror of the app's Help topics, using screenshots and notes from the built-in guide.
 - [[Visual Interface Tour]] - screenshot-led tour of the landing page and main workspaces.
 - [[Printer Interface Gallery]] - focused screenshots of the connected printer dashboard, status, macros, analytics, and bed height map.
+- [[Print Farm Intelligence]] - smart queues, all-camera grid, A/B comparison, spool inventory, and layer gallery.
 - [[Filament Profiles]] - material profile fields, defaults, and printer/profile relationships.
 - [[Mid-print Object Cancellation]] - supported firmware, object labels, dashboard cancel surfaces, and manual fallbacks.
 - [[Print Tuning and Utilities]] - input shaper, pressure advance, power, spools, timelapse, and updates.
 - [[Safety Limits]] - temperature caps, high-temperature warnings, thermal alerts, and emergency-stop guard rails.
 - [[Files and Settings Bundles]] - design documents, settings bundles, backups, and per-printer/global scope.
 - [[Notifications and Updates]] - bell alerts, update status, notification preferences, and site update flow.
+- [[Keyboard Shortcuts]] - Design, Sketch, and universal keyboard bindings.
+- [[Tips and Tricks]] - modeling, slicing, printer operation, and farm habits.
 - [[Dashboard Layout Editing]] - screenshot walkthrough of editing dashboard cards, toggling hidden cards, and customizing the layout.
 - [[Prepare Object Walkthrough]] - object-loaded Prepare workflow with cropped screenshots, printability checks, slicing preview, and G-code inspection.
 - [[Prepare Profiles and Printer Creation]] - cropped screenshot walkthrough for profile buttons, adding a printer, and editing created printer settings.
