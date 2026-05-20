@@ -30,9 +30,17 @@ Simulation controls sit in the preview footer. They include reset, play, playbac
 
 ![Cindr3D G-code simulation controls](images/cindr3d-gcode-sim-controls-crop.png)
 
+The cropped footer view highlights the controls used during playback: reset, play, speed multiplier, scrub slider, elapsed time, **Simulate**, and **Section**.
+
+![Cindr3D G-code simulation footer crop](images/cindr3d-gcode-simulation-footer-crop.png)
+
 During simulation, the preview advances through the toolpath and the G-code panel remains aligned with the active command range.
 
 ![Cindr3D G-code simulation playing](images/cindr3d-gcode-simulation-playing.png)
+
+The viewport crop shows the simulated layer range while playback is active.
+
+![Cindr3D G-code simulation viewport crop](images/cindr3d-gcode-simulation-viewport-crop.png)
 
 ## Speed and Scrubbing
 
@@ -45,6 +53,14 @@ The speed selector supports multiple playback rates, and the scrub slider can ju
 Section view clips the preview volume so users can inspect interior toolpaths. This is useful for checking wall order, infill density, hidden voids, and how toolpaths behave through a specific layer range.
 
 ![Cindr3D G-code section mode](images/cindr3d-gcode-section-mode.png)
+
+The section viewport crop focuses on the clipped build volume and exposed toolpaths.
+
+![Cindr3D G-code section viewport crop](images/cindr3d-gcode-section-viewport-crop.png)
+
+When section mode is enabled, a section-depth slider appears in the footer next to the simulation controls.
+
+![Cindr3D G-code section footer crop](images/cindr3d-gcode-section-footer-crop.png)
 
 ## Output Controls
 
