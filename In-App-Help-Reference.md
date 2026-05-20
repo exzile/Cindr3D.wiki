@@ -8,6 +8,7 @@ Cindr3D includes a built-in Help guide from the question-mark button in the top 
 
 | In-app topic | What it covers | Related wiki page |
 |--------------|----------------|-------------------|
+| Operator runbooks | Short checklist paths through setup, CAD, Prepare, printer, camera, calibration, dashboards, queues, and backups | [[Operator Runbooks]] |
 | Getting started | Workspace selector, top bar, File menu, settings bundles, and theme controls | [[Getting Started]] |
 | Guided tutorials | Browser-local tutorial progress for first design, calibration, pressure advance, and object cancellation tasks | [[Guided Tutorials]] |
 | Design workspace | Sketch-to-feature flow, parametric library, configurations, drawings, mesh repair, components, timeline, inspection, and viewport navigation | [[CAD and Modeling]] |

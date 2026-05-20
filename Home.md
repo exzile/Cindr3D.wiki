@@ -9,6 +9,7 @@ Use this wiki as the practical handbook for setting up, running, and extending t
 ## Start Here
 
 - [[Getting Started]] - install dependencies, run the app, and build production assets.
+- [[Operator Runbooks]] - practical checklists for first run, CAD, printer setup, camera, slicing, calibration, dashboards, queues, and backups.
 - [[Guided Tutorials]] - first-win workflows for CAD, calibration, pressure advance, and object cancellation.
 - [[Feature Overview]] - understand the Design, Prepare, 3D Printer, and AI workspaces.
 - [[Printer Workflows]] - connect printers, monitor jobs, use cameras, and manage firmware-specific features.

@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Getting Started]]
+- [[Operator Runbooks]]
 - [[Guided Tutorials]]
 - [[Feature Overview]]
 - [[Printer Workflows]]
