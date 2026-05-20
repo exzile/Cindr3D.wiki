@@ -20,6 +20,7 @@
 - [[Printer Interface Gallery]]
 - [[Dashboard Layout Editing]]
 - [[Prepare Object Walkthrough]]
+- [[Prepare Profiles and Printer Creation]]
 - [[G-code Preview Simulation and Breakpoints]]
 
 ## Project

@@ -30,6 +30,8 @@ Slicer settings can be edited alongside the plate. Advanced mode exposes quality
 
 ![Cindr3D Prepare slicer settings crop](images/cindr3d-prepare-slicer-settings-crop.png)
 
+The active printer and filament profiles are set from the Prepare ribbon. For the printer profile creation flow, see [[Prepare Profiles and Printer Creation]].
+
 ## Auto Arrange
 
 Auto Arrange can reposition plate objects before slicing. For a single object, the result is subtle but still useful as part of the preparation flow.

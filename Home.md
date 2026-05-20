@@ -27,6 +27,7 @@ Use this wiki as the practical handbook for setting up, running, and extending t
 - [[Printer Interface Gallery]] - focused screenshots of the connected printer dashboard, status, macros, analytics, and bed height map.
 - [[Dashboard Layout Editing]] - screenshot walkthrough of editing dashboard cards, toggling hidden cards, and customizing the layout.
 - [[Prepare Object Walkthrough]] - object-loaded Prepare workflow with cropped screenshots, printability checks, slicing preview, and G-code inspection.
+- [[Prepare Profiles and Printer Creation]] - cropped screenshot walkthrough for profile buttons, adding a printer, and editing created printer settings.
 - [[G-code Preview Simulation and Breakpoints]] - focused walkthrough of G-code panel lines, breakpoints, simulation playback, scrubbing, and section view.
 
 ## Quick Facts

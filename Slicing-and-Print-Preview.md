@@ -6,6 +6,8 @@ The Prepare workspace handles plate setup, slicing, calibration, and G-code insp
 
 For an object-loaded screenshot walkthrough, see [[Prepare Object Walkthrough]].
 
+For printer profile creation and cropped screenshots of the profile editor, see [[Prepare Profiles and Printer Creation]].
+
 For G-code breakpoints, simulation playback, and section view screenshots, see [[G-code Preview Simulation and Breakpoints]].
 
 ## Plate Setup
@@ -23,6 +25,8 @@ Common tasks:
 ## Profiles
 
 Cindr3D separates printer, print, and material profiles so the same model can be prepared for different machines and materials.
+
+![Cindr3D Prepare profile buttons](images/cindr3d-prepare-profiles-ribbon-crop.png)
 
 Profile areas:
 
