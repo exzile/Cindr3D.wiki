@@ -6,6 +6,12 @@ Cindr3D treats printer control as a cross-firmware workflow. Tabs and commands a
 
 ![Cindr3D printer feature filter](images/cindr3d-feature-printer-filter.png)
 
+## Connected Printer Dashboard
+
+When a printer is configured, Cindr3D opens the full printer ribbon and live dashboard controls.
+
+![Cindr3D connected printer dashboard](images/cindr3d-printer-dashboard-live.png)
+
 ## Supported Ecosystems
 
 | Feature Area | Klipper | Duet/RRF | Marlin USB | Other |
@@ -44,6 +50,18 @@ Fleet features help small workshops manage more than one printer:
 - Per-printer camera stream configuration
 - PTZ presets for supported network cameras
 - Spool tracking and material roll-up
+
+## Machine Status
+
+The Status tab summarizes firmware state, endstops, probes, sensors, boards, motors, outputs, and network information from the connected printer.
+
+![Cindr3D printer status tab](images/cindr3d-printer-status.png)
+
+## Bed Height Map
+
+The Height Map tab provides 2D and 3D bed visualization, probing actions, mesh compensation controls, and deviation statistics.
+
+![Cindr3D printer height map](images/cindr3d-printer-height-map.png)
 
 ## Integrations
 

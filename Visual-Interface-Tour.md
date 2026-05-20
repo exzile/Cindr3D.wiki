@@ -40,6 +40,10 @@ The printer dashboard starts with connection setup, then unlocks live controls, 
 
 ![Cindr3D printer dashboard connection view](images/cindr3d-printer-dashboard.png)
 
+With a configured printer, the dashboard expands into live monitoring, camera, tool, heater, and control panels.
+
+![Cindr3D connected printer dashboard](images/cindr3d-printer-dashboard-live.png)
+
 ## Feature Browser
 
 The public feature browser groups capability areas and lets users filter by workspace.
@@ -49,6 +53,14 @@ The public feature browser groups capability areas and lets users filter by work
 ### Printer Features
 
 ![Cindr3D printer feature filter](images/cindr3d-feature-printer-filter.png)
+
+### Printer Diagnostics
+
+![Cindr3D printer status tab](images/cindr3d-printer-status.png)
+
+### Bed Height Map
+
+![Cindr3D printer height map](images/cindr3d-printer-height-map.png)
 
 ### AI and Help Features
 

@@ -24,6 +24,7 @@ Use this wiki as the practical handbook for setting up, running, and extending t
 - [[Release and Roadmap]] - version notes, release assets, shipped phases, and upcoming work.
 - [[Troubleshooting]] - common setup, build, hosting, printer, and AI/MCP issues.
 - [[Visual Interface Tour]] - screenshot-led tour of the landing page and main workspaces.
+- [[Printer Interface Gallery]] - focused screenshots of the connected printer dashboard, status, macros, analytics, and bed height map.
 
 ## Quick Facts
 

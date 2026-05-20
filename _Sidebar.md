@@ -17,6 +17,7 @@
 - [[Release and Roadmap]]
 - [[Troubleshooting]]
 - [[Visual Interface Tour]]
+- [[Printer Interface Gallery]]
 
 ## Project
 
