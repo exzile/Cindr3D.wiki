@@ -2,6 +2,8 @@
 
 The Prepare workspace handles plate setup, slicing, calibration, and G-code inspection.
 
+![Cindr3D Prepare workspace](images/cindr3d-prepare-workspace.png)
+
 ## Plate Setup
 
 Use the plate view to arrange one or more objects before slicing.

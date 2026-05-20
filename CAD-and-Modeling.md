@@ -2,6 +2,8 @@
 
 The Design workspace is where Cindr3D behaves like a browser-based CAD tool. It is aimed at practical printable parts, fixture design, workshop utilities, and quick iteration.
 
+![Cindr3D Design workspace](images/cindr3d-design-workspace.png)
+
 ## Viewport Basics
 
 Use the 3D viewport to inspect and manipulate parts.

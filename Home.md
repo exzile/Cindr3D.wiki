@@ -4,6 +4,8 @@ Cindr3D is a browser-based CAD, slicing, and printer-control workspace for maker
 
 Use this wiki as the practical handbook for setting up, running, and extending the project.
 
+![Cindr3D home overview](images/cindr3d-home-overview.png)
+
 ## Start Here
 
 - [[Getting Started]] - install dependencies, run the app, and build production assets.
