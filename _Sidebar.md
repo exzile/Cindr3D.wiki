@@ -9,6 +9,14 @@
 - [[Development and Testing]]
 - [[Contributing and Security]]
 
+## Deep Dives
+
+- [[CAD and Modeling]]
+- [[Slicing and Print Preview]]
+- [[Integrations and Automation]]
+- [[Release and Roadmap]]
+- [[Troubleshooting]]
+
 ## Project
 
 - [Repository](https://github.com/exzile/Cindr3D)

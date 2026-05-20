@@ -14,6 +14,14 @@ Use this wiki as the practical handbook for setting up, running, and extending t
 - [[Development and Testing]] - project layout, useful scripts, checks, and GitNexus guidance.
 - [[Contributing and Security]] - contribution expectations and security reporting notes.
 
+## Deep Dives
+
+- [[CAD and Modeling]] - sketching, features, configurations, drawings, mesh repair, and exports.
+- [[Slicing and Print Preview]] - plate setup, profiles, G-code preview, object labels, and calibration.
+- [[Integrations and Automation]] - webhooks, chat notifications, MQTT, Home Assistant, enclosure, and safety automation.
+- [[Release and Roadmap]] - version notes, release assets, shipped phases, and upcoming work.
+- [[Troubleshooting]] - common setup, build, hosting, printer, and AI/MCP issues.
+
 ## Quick Facts
 
 | Topic | Detail |
