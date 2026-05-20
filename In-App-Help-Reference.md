@@ -16,10 +16,14 @@ Cindr3D includes a built-in Help guide from the question-mark button in the top 
 | 3D Printer workspace | Fleet cards, monitor dashboard, card layout editing, dashboard preview, connection setup, per-printer settings, and printer tools | [[Printer Workflows]] |
 | Integrations and enclosure safety | Webhooks, MQTT, Home Assistant, chamber controls, air quality, door sensors, stepper tuning, and profile import | [[Integrations and Automation]] |
 | Connection setup | Network and USB connection flows across Duet/RRF, Klipper, Marlin, Smoothie, grbl, Repetier, and generic G-code devices | [[Printer Connection Setup]] |
+| USB connection | Web Serial requirements, port selection, baud rate, diagnostics, and USB limitations | [[USB Connection (Web Serial)]] |
 | Cameras | Camera settings, stream testing, saved previews, dashboard cards, and common browser/RTSP caveats | [[Camera Setup]] |
 | Filament profiles | Material defaults, per-printer profile fields, and default filament behavior | [[Filament Profiles]] |
 | Mid-print object cancellation | Firmware support, slicer labels, dashboard surfaces, and manual fallbacks | [[Mid-print Object Cancellation]] |
 | Print tuning & utilities | Input shaper, pressure advance, power devices, spools, timelapse, and updates | [[Print Tuning and Utilities]] |
+| Safety limits | Temperature caps, warning thresholds, thermal alerts, and emergency-stop confirmation | [[Safety Limits]] |
+| Files and settings bundles | Design files, workspace settings bundles, backups, and per-printer/global preferences | [[Files and Settings Bundles]] |
+| Notifications and updates | Bell alerts, severity preferences, site update checks, and install flow | [[Notifications and Updates]] |
 | AI assistant and MCP | Local MCP pairing, AI workspace tools, screenshots, model context, and troubleshooting | [[AI Assistant and MCP]] |
 | Troubleshooting | Startup, Vite, slicing, preview, printer connection, camera, update, and AI/MCP fixes | [[Troubleshooting]] |
 

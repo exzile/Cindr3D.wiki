@@ -12,6 +12,7 @@ Use this wiki as the practical handbook for setting up, running, and extending t
 - [[Feature Overview]] - understand the Design, Prepare, 3D Printer, and AI workspaces.
 - [[Printer Workflows]] - connect printers, monitor jobs, use cameras, and manage firmware-specific features.
 - [[Printer Connection Setup]] - firmware, network, USB, presets, testing, and reconnect setup.
+- [[USB Connection (Web Serial)]] - browser serial requirements, baud rate, diagnostics, and limitations.
 - [[Camera Setup]] - network, browser USB, server USB, stream testing, dashboard previews, and troubleshooting.
 - [[AI Assistant and MCP]] - pair local AI clients with Cindr3D's localhost MCP server.
 - [[Self Hosting and Updates]] - serve Cindr3D from a static host or Orange Pi and use the optional updater.
@@ -31,6 +32,9 @@ Use this wiki as the practical handbook for setting up, running, and extending t
 - [[Filament Profiles]] - material profile fields, defaults, and printer/profile relationships.
 - [[Mid-print Object Cancellation]] - supported firmware, object labels, dashboard cancel surfaces, and manual fallbacks.
 - [[Print Tuning and Utilities]] - input shaper, pressure advance, power, spools, timelapse, and updates.
+- [[Safety Limits]] - temperature caps, high-temperature warnings, thermal alerts, and emergency-stop guard rails.
+- [[Files and Settings Bundles]] - design documents, settings bundles, backups, and per-printer/global scope.
+- [[Notifications and Updates]] - bell alerts, update status, notification preferences, and site update flow.
 - [[Dashboard Layout Editing]] - screenshot walkthrough of editing dashboard cards, toggling hidden cards, and customizing the layout.
 - [[Prepare Object Walkthrough]] - object-loaded Prepare workflow with cropped screenshots, printability checks, slicing preview, and G-code inspection.
 - [[Prepare Profiles and Printer Creation]] - cropped screenshot walkthrough for profile buttons, adding a printer, and editing created printer settings.

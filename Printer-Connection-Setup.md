@@ -62,6 +62,8 @@ Requirements:
 
 USB is useful for direct G-code transport, but network mode is required for richer file listings, object models, graphs, height maps, and firmware-specific dashboards.
 
+For the deeper serial workflow, see [[USB Connection (Web Serial)]].
+
 ## Test, Then Connect
 
 Always run **Test Connection** first. It verifies host, firmware type, and password without opening the persistent live session.
@@ -75,8 +77,17 @@ Common failures:
 - Timeout: network route, firewall, Wi-Fi, or printer service issue.
 - Garbled USB output: wrong baud rate.
 
+## Auto-Reconnect
+
+Auto-reconnect can retry dropped network or USB sessions after the connection settings are known-good.
+
+![Cindr3D auto reconnect toggle](images/help-conn-auto-reconnect.png)
+
+Leave it off during first setup so connection errors stay obvious. Enable it once testing is stable, then tune retry interval and max retries to match the workshop network.
+
 ## Related Pages
 
 - [[Printer Workflows]]
+- [[USB Connection (Web Serial)]]
 - [[Camera Setup]]
 - [[Troubleshooting]]
