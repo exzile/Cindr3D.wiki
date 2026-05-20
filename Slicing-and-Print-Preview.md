@@ -6,6 +6,8 @@ The Prepare workspace handles plate setup, slicing, calibration, and G-code insp
 
 For an object-loaded screenshot walkthrough, see [[Prepare Object Walkthrough]].
 
+For G-code breakpoints, simulation playback, and section view screenshots, see [[G-code Preview Simulation and Breakpoints]].
+
 ## Plate Setup
 
 Use the plate view to arrange one or more objects before slicing.
@@ -75,6 +77,12 @@ Features include:
 - Click-to-jump between preview and source
 - Scrub-to-follow behavior
 - Breakpoint-style inspection for step-by-step review
+
+## Simulation and Section View
+
+The Preview footer includes simulation playback, speed selection, scrub controls, section view, export, and send-to-printer actions.
+
+![Cindr3D G-code simulation controls](images/cindr3d-gcode-sim-controls-crop.png)
 
 This is useful when tuning post-processors, comparing slicer behavior, or debugging firmware-specific commands.
 

@@ -55,3 +55,5 @@ The layer slider lets users inspect a layer range without leaving the preview.
 The G-code panel opens under the preview and follows the selected layer. It includes line numbers, syntax-highlighted moves, progress comments, object labels, and breakpoint buttons.
 
 ![Cindr3D Prepare G-code panel](images/cindr3d-prepare-gcode-panel.png)
+
+For a focused walkthrough of breakpoints, simulation playback, scrubbing, and section view, see [[G-code Preview Simulation and Breakpoints]].
