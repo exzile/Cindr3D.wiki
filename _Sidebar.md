@@ -18,6 +18,7 @@
 - [[Troubleshooting]]
 - [[Visual Interface Tour]]
 - [[Printer Interface Gallery]]
+- [[Dashboard Layout Editing]]
 
 ## Project
 

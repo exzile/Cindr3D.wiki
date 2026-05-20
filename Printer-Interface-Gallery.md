@@ -8,6 +8,8 @@ The dashboard combines live printer state, camera preview, tool presets, heaters
 
 ![Cindr3D connected printer dashboard](images/cindr3d-printer-dashboard-live.png)
 
+For dashboard customization screenshots, see [[Dashboard Layout Editing]].
+
 ## Machine Status
 
 The Status tab shows a compact health view: machine state, endstops, probes, analog sensors, board information, motor drivers, outputs, and firmware metadata.

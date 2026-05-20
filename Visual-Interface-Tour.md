@@ -44,6 +44,10 @@ With a configured printer, the dashboard expands into live monitoring, camera, t
 
 ![Cindr3D connected printer dashboard](images/cindr3d-printer-dashboard-live.png)
 
+The same dashboard can be edited with visible grid guides, resize handles, active card toggles, and hidden card add buttons.
+
+![Cindr3D dashboard edit layout mode](images/cindr3d-dashboard-edit-layout.png)
+
 ## Feature Browser
 
 The public feature browser groups capability areas and lets users filter by workspace.
