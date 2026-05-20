@@ -2,6 +2,20 @@
 
 Keyboard shortcuts speed up repeated Design, Sketch, and general editing workflows. Browser shortcuts still apply unless the active workspace intercepts the key.
 
+![Cindr3D sketch ribbon](images/help-sketch-ribbon.png)
+
+## Most Used
+
+| Keys | Action |
+|------|--------|
+| `S` | Sketch |
+| `D` | Dimension |
+| `E` | Extrude |
+| `L` | Line |
+| `R` | Rectangle |
+| `C` | Circle |
+| `Esc` | Cancel command / close dialog |
+
 ## Design: Create
 
 | Keys | Action |

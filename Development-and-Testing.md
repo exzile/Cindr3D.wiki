@@ -2,6 +2,19 @@
 
 This page summarizes the repository structure and day-to-day development commands.
 
+![Cindr3D design workspace](images/cindr3d-design-workspace.png)
+
+## Common Developer Loop
+
+| Phase | Command |
+|-------|---------|
+| Install | `npm install` |
+| Run locally | `npm run dev` |
+| Type check | `npm run typecheck` |
+| Lint | `npm run lint` |
+| Test once | `npm run test:run` |
+| Build | `npm run build` |
+
 ## Project Layout
 
 ```text

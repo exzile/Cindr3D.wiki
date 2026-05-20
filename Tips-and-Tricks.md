@@ -2,6 +2,18 @@
 
 These habits make Cindr3D easier to use on real projects and shared printers.
 
+![Cindr3D workflow overview](images/cindr3d-workflow-prepare.png)
+
+## Quick Picks
+
+| If you are... | Do this first |
+|---------------|---------------|
+| Modeling a new part | Fully constrain the first sketch |
+| Importing an STL | Run mesh diagnostics before slicing |
+| Tuning print quality | Calibrate first layer, temperature, flow, then retraction |
+| Adding a printer | Test connection before Connect |
+| Running a small farm | Assign filament profiles before queueing |
+
 ## Modeling
 
 - Fully constrain sketches before adding features. Under-constrained sketches that drive features are a common source of rebuild surprises.

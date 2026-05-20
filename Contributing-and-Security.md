@@ -1,5 +1,7 @@
 # Contributing and Security
 
+![Cindr3D top bar quick actions](images/help-topbar-quick-actions-crop.png)
+
 ## Contributing
 
 Start with the repository files:
@@ -9,6 +11,14 @@ Start with the repository files:
 - `SECURITY.md`
 
 Good contributions are focused and easy to review.
+
+| Contribution type | Useful context |
+|-------------------|----------------|
+| Bug fix | Reproduction steps, expected behavior, screenshots/logs |
+| Test | Targeted scenario and why it matters |
+| Import/export | Sample file shape and compatibility goal |
+| Printer workflow | Firmware type, transport, and safety considerations |
+| Documentation | User task being clarified |
 
 Examples:
 

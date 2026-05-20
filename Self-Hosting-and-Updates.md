@@ -2,6 +2,17 @@
 
 Cindr3D builds to static files and can be hosted by any static web server that falls back to `index.html` for unknown routes.
 
+![Cindr3D home overview](images/cindr3d-home-overview.png)
+
+## Hosting Options
+
+| Option | Best for |
+|--------|----------|
+| Local dev server | Development and testing |
+| Static web server | Simple LAN hosting |
+| Orange Pi / small Linux board | Printer-adjacent workshop hosting |
+| GitHub release asset updater | Device installs that should update without rebuilding locally |
+
 ## Static Build
 
 ```bash

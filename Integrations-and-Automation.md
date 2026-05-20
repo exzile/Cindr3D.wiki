@@ -2,6 +2,20 @@
 
 Cindr3D includes workshop-oriented integrations so printer events can reach the tools already used around a maker space or home lab.
 
+![Cindr3D AI and printer automation feature areas](images/cindr3d-feature-ai-filter.png)
+
+## At a Glance
+
+| Area | Use it for |
+|------|------------|
+| Notification bridges | Human-visible print start, failure, pause, and completion alerts |
+| MQTT telemetry | Workshop dashboards, sensors, automations, and external consumers |
+| Home Assistant | Entities, dashboards, and household/workshop automations |
+| Slicer profile exchange | Importing known Cura/Orca/Bambu/3MF settings |
+| Power-loss recovery | Guided resume after reconnect |
+| Enclosure safety | Chamber, door, air quality, and preheat/cooldown behavior |
+| Stepper tuning | Per-axis current, microstep, and mode experiments |
+
 ## Event Types
 
 Common automation events include:

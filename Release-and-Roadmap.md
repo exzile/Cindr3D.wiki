@@ -2,6 +2,18 @@
 
 This page summarizes public release and planning information for Cindr3D.
 
+![Cindr3D feature summary](images/cindr3d-feature-summary.png)
+
+## Release Flow
+
+| Step | Output |
+|------|--------|
+| Validate | TypeScript, lint, tests, build, and WASM checks pass |
+| Build | Static `dist/` output is generated |
+| Package | Release ZIP contains `index.html` and `assets/`, or `dist/index.html` and `dist/assets/` |
+| Publish | GitHub release includes the static asset |
+| Verify | Static host or device updater can install and serve the release |
+
 ## Current Package Version
 
 The repository package version is tracked in `package.json`.

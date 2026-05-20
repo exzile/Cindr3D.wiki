@@ -4,6 +4,10 @@ Cindr3D exposes a localhost-only Model Context Protocol server during developmen
 
 ![Cindr3D AI and Help feature filter](images/cindr3d-feature-ai-filter.png)
 
+## Visual Cues
+
+![Cindr3D AI MCP status badge](images/help-topbar-quick-actions-crop.png)
+
 ## Connection
 
 | Item | Value |
