@@ -8,6 +8,8 @@ For an object-loaded screenshot walkthrough, see [[Prepare Object Walkthrough]].
 
 For printer profile creation and cropped screenshots of the profile editor, see [[Prepare Profiles and Printer Creation]].
 
+For setting-by-setting tuning guidance, see [[Slicer Settings Reference]].
+
 For G-code breakpoints, simulation playback, and section view screenshots, see [[G-code Preview Simulation and Breakpoints]].
 
 ## Plate Setup

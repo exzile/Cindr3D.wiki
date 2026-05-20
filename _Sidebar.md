@@ -16,7 +16,9 @@
 ## Deep Dives
 
 - [[CAD and Modeling]]
+- [[Sketching and Dimensions]]
 - [[Slicing and Print Preview]]
+- [[Slicer Settings Reference]]
 - [[Integrations and Automation]]
 - [[Release and Roadmap]]
 - [[Troubleshooting]]

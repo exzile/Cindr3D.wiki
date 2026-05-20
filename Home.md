@@ -23,7 +23,9 @@ Use this wiki as the practical handbook for setting up, running, and extending t
 ## Deep Dives
 
 - [[CAD and Modeling]] - sketching, features, configurations, drawings, mesh repair, and exports.
+- [[Sketching and Dimensions]] - sketch planes, draw tools, constraints, dimensions, and palette controls.
 - [[Slicing and Print Preview]] - plate setup, profiles, G-code preview, object labels, and calibration.
+- [[Slicer Settings Reference]] - layer height, walls, infill, speed, supports, adhesion, seams, and tuning guidance.
 - [[Integrations and Automation]] - webhooks, chat notifications, MQTT, Home Assistant, enclosure, and safety automation.
 - [[Release and Roadmap]] - version notes, release assets, shipped phases, and upcoming work.
 - [[Troubleshooting]] - common setup, build, hosting, printer, and AI/MCP issues.

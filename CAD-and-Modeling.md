@@ -20,6 +20,8 @@ Common actions:
 
 Sketches can be created on the XY, XZ, or YZ plane. Sketch geometry is dimensioned in millimeters by default.
 
+For the full sketch tool and constraint reference, see [[Sketching and Dimensions]].
+
 Common sketch entities:
 
 - Line
