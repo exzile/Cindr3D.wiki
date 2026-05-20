@@ -1,0 +1,55 @@
+# Visual Interface Tour
+
+This page gives a screenshot-led overview of the major Cindr3D surfaces.
+
+## Landing Overview
+
+The landing page frames Cindr3D as a single browser workspace for design, print preparation, and printer operations.
+
+![Cindr3D home overview](images/cindr3d-home-overview.png)
+
+## Workflow Story
+
+The workflow section shows how Cindr3D moves from modeling to preparation to monitored printing.
+
+### Prepare
+
+![Cindr3D Prepare workflow overview](images/cindr3d-workflow-prepare.png)
+
+### Print
+
+![Cindr3D Print workflow overview](images/cindr3d-workflow-print.png)
+
+## Main App Workspaces
+
+### Design
+
+The Design workspace uses a CAD-style ribbon, model browser, large 3D viewport, and feature timeline.
+
+![Cindr3D Design workspace](images/cindr3d-design-workspace.png)
+
+### Prepare
+
+The Prepare workspace combines object-on-plate management, a build volume preview, slicing actions, and detailed slicer settings.
+
+![Cindr3D Prepare workspace](images/cindr3d-prepare-workspace.png)
+
+### Printer
+
+The printer dashboard starts with connection setup, then unlocks live controls, files, configuration, monitoring, and camera panels when a printer is configured.
+
+![Cindr3D printer dashboard connection view](images/cindr3d-printer-dashboard.png)
+
+## Feature Browser
+
+The public feature browser groups capability areas and lets users filter by workspace.
+
+![Cindr3D feature summary](images/cindr3d-feature-summary.png)
+
+### Printer Features
+
+![Cindr3D printer feature filter](images/cindr3d-feature-printer-filter.png)
+
+### AI and Help Features
+
+![Cindr3D AI and Help feature filter](images/cindr3d-feature-ai-filter.png)

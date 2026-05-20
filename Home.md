@@ -23,6 +23,7 @@ Use this wiki as the practical handbook for setting up, running, and extending t
 - [[Integrations and Automation]] - webhooks, chat notifications, MQTT, Home Assistant, enclosure, and safety automation.
 - [[Release and Roadmap]] - version notes, release assets, shipped phases, and upcoming work.
 - [[Troubleshooting]] - common setup, build, hosting, printer, and AI/MCP issues.
+- [[Visual Interface Tour]] - screenshot-led tour of the landing page and main workspaces.
 
 ## Quick Facts
 

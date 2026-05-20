@@ -4,6 +4,8 @@ Cindr3D treats printer control as a cross-firmware workflow. Tabs and commands a
 
 ![Cindr3D printer dashboard connection view](images/cindr3d-printer-dashboard.png)
 
+![Cindr3D printer feature filter](images/cindr3d-feature-printer-filter.png)
+
 ## Supported Ecosystems
 
 | Feature Area | Klipper | Duet/RRF | Marlin USB | Other |

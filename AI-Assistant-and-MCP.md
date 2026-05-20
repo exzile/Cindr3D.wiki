@@ -2,6 +2,8 @@
 
 Cindr3D exposes a localhost-only Model Context Protocol server during development. The server relays AI tool calls into the open Cindr3D browser tab.
 
+![Cindr3D AI and Help feature filter](images/cindr3d-feature-ai-filter.png)
+
 ## Connection
 
 | Item | Value |

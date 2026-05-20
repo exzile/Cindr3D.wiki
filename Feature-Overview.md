@@ -2,6 +2,8 @@
 
 Cindr3D combines CAD, print preparation, printer operations, and local AI tooling in one browser workspace.
 
+![Cindr3D feature summary](images/cindr3d-feature-summary.png)
+
 ## Design Workspace
 
 The Design workspace focuses on browser-based CAD and printable model creation.
@@ -23,6 +25,8 @@ Highlights include:
 
 The Prepare workspace handles plate setup, slicing, and print-preview inspection.
 
+![Cindr3D Prepare workflow overview](images/cindr3d-workflow-prepare.png)
+
 Highlights include:
 
 - Multi-object plate layout
@@ -37,6 +41,8 @@ Highlights include:
 ## 3D Printer Workspace
 
 The 3D Printer workspace is designed for single-printer control and small fleet management.
+
+![Cindr3D Print workflow overview](images/cindr3d-workflow-print.png)
 
 Highlights include:
 

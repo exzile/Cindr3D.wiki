@@ -16,6 +16,7 @@
 - [[Integrations and Automation]]
 - [[Release and Roadmap]]
 - [[Troubleshooting]]
+- [[Visual Interface Tour]]
 
 ## Project
 
