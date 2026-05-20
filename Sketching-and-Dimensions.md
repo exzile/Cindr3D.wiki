@@ -103,6 +103,8 @@ Useful toggles:
 
 Finish Sketch returns to the Design ribbon. Closed profiles become available for Extrude, Revolve, Loft, and related features. Open profiles can drive Sweep, Pipe, or Rib features.
 
+![Cindr3D sketch profile after extrusion](images/cindr3d-design-box-viewport-crop.png)
+
 To re-edit a sketch, double-click it in the component tree or timeline, or right-click and choose Edit Sketch.
 
 ## Related Pages

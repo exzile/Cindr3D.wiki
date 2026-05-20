@@ -10,6 +10,8 @@ For a cropped screenshot walkthrough using a modeled box object, see [[Design Bo
 
 Use the 3D viewport to inspect and manipulate parts.
 
+![Cindr3D Design box viewport crop](images/cindr3d-design-box-viewport-crop.png)
+
 Common actions:
 
 - Orbit, pan, and zoom around the model
@@ -17,6 +19,10 @@ Common actions:
 - Toggle visibility from the component tree
 - Inspect the feature timeline to understand how the model was built
 - Use selection filters when a dense model has overlapping bodies, sketches, or features
+
+The browser tree keeps the part structure visible while you work, including bodies, sketches, origins, and visibility toggles.
+
+![Cindr3D Design box browser crop](images/cindr3d-design-box-browser-crop.png)
 
 ## Sketching
 

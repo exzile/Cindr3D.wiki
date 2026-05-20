@@ -68,6 +68,8 @@ Good construction geometry makes sketches easier to place and makes later edits 
 
 The timeline records feature history in creation order.
 
+![Cindr3D Design box timeline crop](images/cindr3d-design-box-timeline-crop.png)
+
 Useful timeline habits:
 
 - Rename important features.
@@ -81,6 +83,8 @@ If a rebuild fails, inspect the first broken feature rather than fixing symptoms
 ## Components and Tree
 
 The component tree lists bodies, sketches, components, and reference geometry.
+
+![Cindr3D Design box browser crop](images/cindr3d-design-box-browser-crop.png)
 
 Tree actions include:
 

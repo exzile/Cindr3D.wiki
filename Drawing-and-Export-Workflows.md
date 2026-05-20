@@ -8,6 +8,8 @@ The Drawing workspace creates shop-facing 2D output from visible Design geometry
 
 Switch to Drawing after creating visible Design geometry.
 
+![Cindr3D model ready for drawing or export](images/cindr3d-design-box-viewport-crop.png)
+
 Cindr3D can generate:
 
 - Top view.

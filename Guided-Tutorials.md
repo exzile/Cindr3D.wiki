@@ -21,6 +21,8 @@ Use tutorials when:
 
 This tutorial walks through a compact CAD-to-Prepare flow:
 
+![Cindr3D modeled box in Design](images/cindr3d-design-box-viewport-crop.png)
+
 1. Open Design.
 2. Start a sketch on the XY plane.
 3. Draw the stand side profile.

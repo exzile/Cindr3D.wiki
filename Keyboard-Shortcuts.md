@@ -18,6 +18,8 @@ Keyboard shortcuts speed up repeated Design, Sketch, and general editing workflo
 
 ## Design: Create
 
+![Cindr3D Design solid ribbon](images/cindr3d-design-box-ribbon-crop.png)
+
 | Keys | Action |
 |------|--------|
 | `S` | Sketch |
