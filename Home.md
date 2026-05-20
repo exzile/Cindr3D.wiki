@@ -11,6 +11,8 @@ Use this wiki as the practical handbook for setting up, running, and extending t
 - [[Getting Started]] - install dependencies, run the app, and build production assets.
 - [[Feature Overview]] - understand the Design, Prepare, 3D Printer, and AI workspaces.
 - [[Printer Workflows]] - connect printers, monitor jobs, use cameras, and manage firmware-specific features.
+- [[Printer Connection Setup]] - firmware, network, USB, presets, testing, and reconnect setup.
+- [[Camera Setup]] - network, browser USB, server USB, stream testing, dashboard previews, and troubleshooting.
 - [[AI Assistant and MCP]] - pair local AI clients with Cindr3D's localhost MCP server.
 - [[Self Hosting and Updates]] - serve Cindr3D from a static host or Orange Pi and use the optional updater.
 - [[Development and Testing]] - project layout, useful scripts, checks, and GitNexus guidance.
@@ -26,6 +28,9 @@ Use this wiki as the practical handbook for setting up, running, and extending t
 - [[In-App Help Reference]] - wiki mirror of the app's Help topics, using screenshots and notes from the built-in guide.
 - [[Visual Interface Tour]] - screenshot-led tour of the landing page and main workspaces.
 - [[Printer Interface Gallery]] - focused screenshots of the connected printer dashboard, status, macros, analytics, and bed height map.
+- [[Filament Profiles]] - material profile fields, defaults, and printer/profile relationships.
+- [[Mid-print Object Cancellation]] - supported firmware, object labels, dashboard cancel surfaces, and manual fallbacks.
+- [[Print Tuning and Utilities]] - input shaper, pressure advance, power, spools, timelapse, and updates.
 - [[Dashboard Layout Editing]] - screenshot walkthrough of editing dashboard cards, toggling hidden cards, and customizing the layout.
 - [[Prepare Object Walkthrough]] - object-loaded Prepare workflow with cropped screenshots, printability checks, slicing preview, and G-code inspection.
 - [[Prepare Profiles and Printer Creation]] - cropped screenshot walkthrough for profile buttons, adding a printer, and editing created printer settings.

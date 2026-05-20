@@ -2,6 +2,8 @@
 
 Cindr3D treats printer control as a cross-firmware workflow. Tabs and commands adapt to the connected printer when enough information is available.
 
+For setup-specific guides, see [[Printer Connection Setup]], [[Camera Setup]], [[Filament Profiles]], [[Mid-print Object Cancellation]], and [[Print Tuning and Utilities]].
+
 ![Cindr3D printer dashboard connection view](images/cindr3d-printer-dashboard.png)
 
 ![Cindr3D printer feature filter](images/cindr3d-feature-printer-filter.png)
