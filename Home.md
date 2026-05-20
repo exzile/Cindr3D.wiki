@@ -23,6 +23,7 @@ Use this wiki as the practical handbook for setting up, running, and extending t
 - [[Integrations and Automation]] - webhooks, chat notifications, MQTT, Home Assistant, enclosure, and safety automation.
 - [[Release and Roadmap]] - version notes, release assets, shipped phases, and upcoming work.
 - [[Troubleshooting]] - common setup, build, hosting, printer, and AI/MCP issues.
+- [[In-App Help Reference]] - wiki mirror of the app's Help topics, using screenshots and notes from the built-in guide.
 - [[Visual Interface Tour]] - screenshot-led tour of the landing page and main workspaces.
 - [[Printer Interface Gallery]] - focused screenshots of the connected printer dashboard, status, macros, analytics, and bed height map.
 - [[Dashboard Layout Editing]] - screenshot walkthrough of editing dashboard cards, toggling hidden cards, and customizing the layout.

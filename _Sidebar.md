@@ -16,6 +16,7 @@
 - [[Integrations and Automation]]
 - [[Release and Roadmap]]
 - [[Troubleshooting]]
+- [[In-App Help Reference]]
 - [[Visual Interface Tour]]
 - [[Printer Interface Gallery]]
 - [[Dashboard Layout Editing]]

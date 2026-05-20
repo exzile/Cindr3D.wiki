@@ -1,0 +1,75 @@
+# In-App Help Reference
+
+Cindr3D includes a built-in Help guide from the question-mark button in the top bar. The in-app guide is best for quick reminders while working; this wiki page mirrors the same structure for reading outside the app.
+
+![Cindr3D help top bar](images/help-topbar.png)
+
+## Help Map
+
+| In-app topic | What it covers | Related wiki page |
+|--------------|----------------|-------------------|
+| Getting started | Workspace selector, top bar, File menu, settings bundles, and theme controls | [[Getting Started]] |
+| Guided tutorials | Browser-local tutorial progress for first design, calibration, pressure advance, and object cancellation tasks | [[Feature Overview]] |
+| Design workspace | Sketch-to-feature flow, parametric library, configurations, drawings, mesh repair, components, timeline, inspection, and viewport navigation | [[CAD and Modeling]] |
+| Sketching and dimensions | Sketch planes, draw tools, constraints, dimensions, palette controls, and finishing sketches | [[CAD and Modeling]] |
+| Prepare and slicing | Plate setup, printer/material profiles, slicer settings, slicing, preview, simulation, G-code export, and section view | [[Slicing and Print Preview]] |
+| 3D Printer workspace | Fleet cards, monitor dashboard, card layout editing, dashboard preview, connection setup, per-printer settings, and printer tools | [[Printer Workflows]] |
+| Integrations and enclosure safety | Webhooks, MQTT, Home Assistant, chamber controls, air quality, door sensors, stepper tuning, and profile import | [[Integrations and Automation]] |
+| Connection setup | Network and USB connection flows across Duet/RRF, Klipper, Marlin, Smoothie, grbl, Repetier, and generic G-code devices | [[Printer Workflows]] |
+| Cameras | Camera settings, stream testing, saved previews, dashboard cards, and common browser/RTSP caveats | [[Printer Workflows]] |
+| AI assistant and MCP | Local MCP pairing, AI workspace tools, screenshots, model context, and troubleshooting | [[AI Assistant and MCP]] |
+| Troubleshooting | Startup, Vite, slicing, preview, printer connection, camera, update, and AI/MCP fixes | [[Troubleshooting]] |
+
+## Workspace Tour
+
+The Help guide starts by explaining the shared top bar and workspace selector, then moves through the major workspaces.
+
+![Cindr3D design help overview](images/help-design-overview.png)
+
+The Design help topics describe the modeling flow: start a sketch, constrain and dimension it, finish the sketch, then create features such as extrude, revolve, sweep, loft, rib, web, emboss, or patch. It also calls out configurations, drawings, mesh repair, components, timeline edits, and inspection overlays.
+
+## Prepare Help
+
+Prepare help focuses on the ribbon, object list, build plate, profiles, settings, preview, and export path.
+
+![Cindr3D Prepare help ribbon](images/help-prepare-ribbon.png)
+
+Important Prepare help notes:
+
+- Add models by drag-and-drop, file picker, URL import, or Add from CAD.
+- Select plate objects from the list or viewport, then move, rotate, scale, mirror, duplicate, lock, hide, recolor, or remove them.
+- Use printer and material profiles before slicing so the build volume and generated G-code match the target machine.
+- Use BASIC, ADVANCED, and EXPERT setting levels to control how much slicer detail is visible.
+- Inspect generated toolpaths in Preview with layer sliders, color modes, G-code lines, simulation, breakpoints, and section view.
+
+For screenshot-heavy walkthroughs, see [[Prepare Object Walkthrough]], [[Prepare Profiles and Printer Creation]], and [[G-code Preview Simulation and Breakpoints]].
+
+## Printer Help
+
+Printer help covers both fleet-level setup and per-printer operation.
+
+![Cindr3D printer connection help](images/help-printer-connection-settings.png)
+
+Core printer help guidance:
+
+- Start on the fleet dashboard to add or select a printer.
+- Use Settings to choose firmware, transport, host/IP or USB serial, presets, reconnect behavior, camera settings, notifications, machine metadata, and backup options.
+- Use Test Connection before Connect when setting up a new printer.
+- Use Monitor for dashboard cards, files, macros, status, console, cameras, temperatures, object cancellation, and print preview.
+- Customize dashboard card layout per printer so the controls used most often stay visible.
+
+## Camera Help
+
+Camera help explains source type, stream URLs, credentials, testing, saved profiles, and dashboard previews.
+
+![Cindr3D camera settings help](images/help-camera-settings.png)
+
+Use a browser-renderable snapshot or MJPEG URL for the most reliable fleet-card and dashboard previews. RTSP normally needs a local bridge because browsers cannot play raw RTSP directly.
+
+## AI and MCP Help
+
+The AI help topic documents the local MCP pairing command, activity status, and what the AI can safely read or control in each workspace.
+
+![Cindr3D AI MCP help](images/help-ai-mcp.png)
+
+For setup details, see [[AI Assistant and MCP]].
